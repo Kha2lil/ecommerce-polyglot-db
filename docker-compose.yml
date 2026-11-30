@@ -30,8 +30,8 @@ services:
     profiles: ["sql"]
     container_name: advdb-postgres
     environment:
-      POSTGRES_USER: student
-      POSTGRES_PASSWORD: student
+      POSTGRES_USER: dbadmin
+      POSTGRES_PASSWORD: dbadmin
       POSTGRES_DB: advdb
     ports:
       - "5432:5432"
